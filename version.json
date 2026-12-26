@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0",
-  "notes": "正式版 1.0",
+  "version": "1.0.1",
+  "notes": "1.0.1：修正養成推薦頭像。",
   "updatePackageUrl": "https://raw.githubusercontent.com/nma688353-cmd/wuwatools/main/wuwa-1.0-app-update.zip",
-  "sha256": "932f0ebac91587bdcb8f1600fb7c36d42310d2fdfbccfbc33bdeaf5d96954e0c",
-  "size": 25648291
+  "sha256": "91cd880cb70c040dcd0889fcb681bc1f257996018677d88d2c5b3ced7b5bfc8a",
+  "size": 25648363
 }
