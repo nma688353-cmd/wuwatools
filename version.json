@@ -1,7 +1,7 @@
 {
-  "version": "1.0.1",
-  "notes": "1.0.1：修正聲骸自動擷取與手動選取辨識。",
+  "version": "1.0.0",
+  "notes": "正式版 1.0",
   "updatePackageUrl": "https://raw.githubusercontent.com/nma688353-cmd/wuwatools/main/wuwa-1.0-app-update.zip",
-  "sha256": "0cdf859e0468df0cea91663495779d787e96cddedc4ef1ebc141bb78f0b638a6",
-  "size": 25646491
+  "sha256": "932f0ebac91587bdcb8f1600fb7c36d42310d2fdfbccfbc33bdeaf5d96954e0c",
+  "size": 25648291
 }
