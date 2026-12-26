@@ -1,7 +1,7 @@
 {
   "version": "1.0.2",
-  "notes": "1.0.2：養成彈窗、聲骸生成圖片（含角色面板開關）、效率修正。",
+  "notes": "1.0.2：養成彈窗、聲骸導出圖片（含角色面板開關與預覽）、效率修正。",
   "updatePackageUrl": "https://raw.githubusercontent.com/nma688353-cmd/wuwatools/main/wuwa-1.0-app-update.zip",
-  "sha256": "f526b83db2a6652e011cee80cd56f644617899aea57140a4b5d924e543b66ea3",
-  "size": 25651953
+  "sha256": "b7e612c2ef68db65709ac7e7007be3b31899f4f25921c747b08a71abad08753f",
+  "size": 25652326
 }
