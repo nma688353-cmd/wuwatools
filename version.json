@@ -1,7 +1,7 @@
 {
-  "version": "1.0.4",
-  "notes": "1.0.4：修正聲骸框超過五個。",
+  "version": "1.0.5",
+  "notes": "1.0.5：全量核對修正（效率口徑、主詞條值、武器類型與數值、套裝主詞條）。",
   "updatePackageUrl": "https://raw.githubusercontent.com/nma688353-cmd/wuwatools/main/wuwa-1.0-app-update.zip",
-  "sha256": "62ea0ef0be11c4e555368a0e69098b9090c4634750a726fc3d4a6843008f2a91",
-  "size": 25809764
+  "sha256": "e53b874f125e3df38f2269312fd18ced5765fe0ad0f3d146469f733a298b3a85",
+  "size": 25813223
 }
