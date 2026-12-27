@@ -1,7 +1,7 @@
 {
-  "version": "1.0.3",
-  "notes": "1.0.3：資料核對修正（效率目標、評分權重、主詞條套裝、武器差距）、蕾貝卡海報。",
+  "version": "1.0.4",
+  "notes": "1.0.4：修正聲骸框超過五個。",
   "updatePackageUrl": "https://raw.githubusercontent.com/nma688353-cmd/wuwatools/main/wuwa-1.0-app-update.zip",
-  "sha256": "d0676f8cc5f937f05c97c2303e9d37027a5d67dd362d6a9917c9a86339d0d41c",
-  "size": 25809745
+  "sha256": "62ea0ef0be11c4e555368a0e69098b9090c4634750a726fc3d4a6843008f2a91",
+  "size": 25809764
 }
